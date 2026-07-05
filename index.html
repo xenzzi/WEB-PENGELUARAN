@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Expense Tracker</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>💸 Smart Expense Tracker</h1>
+
+    <div class="cards">
+
+        <div class="card saldo">
+            <h3>💰 Saldo Awal</h3>
+
+            <div class="input-rp">
+                <span>Rp</span>
+                <input
+                    type="text"
+                    id="saldoAwal"
+                    placeholder="0"
+                    onkeyup="formatInput(this)"
+                >
+            </div>
+
+            <button onclick="setSaldo()">Simpan</button>
+        </div>
+
+        <div class="card keluar">
+            <h3>Total Pengeluaran</h3>
+            <h2 id="total">Rp 0</h2>
+        </div>
+
+        <div class="card sisa">
+            <h3>Sisa Saldo</h3>
+            <h2 id="sisa">Rp 0</h2>
+        </div>
+
+    </div>
+
+    <div class="form">
+
+        <input
+            type="text"
+            id="nama"
+            placeholder="Nama Pengeluaran"
+        >
+
+        <div class="input-rp">
+            <span>Rp</span>
+            <input
+                type="text"
+                id="harga"
+                placeholder="0"
+                onkeyup="formatInput(this)"
+            >
+        </div>
+
+        <button onclick="tambah()">+ Tambah</button>
+
+    </div>
+
+    <table>
+
+        <thead>
+            <tr>
+                <th>No</th>
+                <th>Pengeluaran</th>
+                <th>Nominal</th>
+                <th>Aksi</th>
+            </tr>
+        </thead>
+
+        <tbody id="data">
+
+        </tbody>
+
+    </table>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
